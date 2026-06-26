@@ -1,0 +1,37 @@
+#distancia mínima entre por lo menos un atomo de cada molecula
+tolerance 2.0
+
+
+#genera seed automatica y una posición random en cada ejecución. Si se usa la misma semilla es la mísma posición
+seed -1
+randominitialpoint
+
+#Se define la primera estructura en una caja con dimensiones 60x60x60
+structure pla_box_vac.pdb
+  number 1
+  center
+  fixed 0. 0. 0. 0. 0. 0.
+end structure
+
+structure PEG_ok.pdb
+  number 20
+
+  inside box -30. 27. -25. 25. 140. 25.
+  atoms 134 85
+    inside box -30. 25. -25. 25. 30. 25.
+  end atoms
+end structure
+
+structure PEG_ok.pdb
+  number 20
+  inside box -30. -140. -25. 25. -29. 25.
+  atoms 134 85
+    inside box -30. -30. -25. 25. -28. 25.
+  end atoms 
+end structure
+
+
+#se define el output del sistema
+output surf_pla80_peg20x2.pdb
+
+

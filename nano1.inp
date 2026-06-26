@@ -1,0 +1,27 @@
+tolerance 2.0
+output nano_orden_final.pdb
+filetype pdb
+
+# 1. NÚCLEO: Fármaco en el centro (esfera interna de radio 12 Å)
+structure farmaco.pdb
+  number 10
+  inside sphere 0. 0. 0. 20.
+end structure
+
+# 2. CAPA INTERMEDIA: Corteza de Oro (envuelve al fármaco, grosor de 12 a 17 Å)
+structure oro.pdb
+  number 300
+  inside sphere 0. 0. 0. 22.
+  outside sphere 0. 0. 0. 21.
+end structure
+
+# 3. CAPA EXTERNA: Lípidos/PEG protector (rodea al oro, grosor de 17 a 30 Å)
+structure lipid.pdb
+  number 100
+  atoms 88
+    inside sphere 0. 0. 0. 23.
+  end atoms
+  atoms 1
+    outside sphere 0. 0. 0. 48.
+  end atoms
+end structure

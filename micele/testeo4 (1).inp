@@ -1,0 +1,38 @@
+#distancia de tolorencia entre moleculas 
+
+tolerance 2.0
+
+#se disponen las moleculas según el sistema que se espera 
+
+#se lee el archivo pdb de la molecula
+structure lipid1.pdb
+ #se establecen el número de este tipo de moleculas
+  number 50
+  atoms 1
+   inside sphere 0. 0. 0. 12. 
+  end atoms 
+  atoms 88
+   outside sphere 0. 0. 0. 24.
+  end atoms 
+end structure
+
+structure lipid1.pdb
+ #se establecen el número de este tipo de moleculas
+  number 100
+  atoms 88
+   inside sphere 0. 0. 0. 27. 
+  end atoms 
+  atoms 1
+   outside sphere 0. 0. 0. 39.
+  end atoms 
+end structure
+
+structure Esomeprazol.pdb
+ number 1
+ inside sphere 0. 0. 0. 10.
+ center
+end structure
+
+
+#nombre del archivo de salida
+output vamos_final.pdb

@@ -1,0 +1,22 @@
+#micela bicapa 
+
+#distancia de tolorencia entre moleculas 
+
+tolerance 2.0
+
+#se disponen las moleculas según el sistema que se espera 
+
+#se lee el archivo pdb de la molecula
+structure lipid1.pdb
+ #se establecen el número de este tipo de moleculas
+  number 50
+ #es posible indicar el numero del atomo en especifico que se quiere dentro de la forma establecida 
+  
+   inside cube 0. 0. 0. 60. #.sfera con centro 0,0,0 con radio de 29 A
+  
+end structure
+
+
+
+#nombre del archivo de salida
+output box.pdb

@@ -1,0 +1,34 @@
+
+
+#distancia mínima entre por lo menos un atomo de cada molecula
+tolerance 3.0
+
+
+#genera seed automatica y una posición random en cada ejecución. Si se usa la misma semilla es la mísma posición
+seed -1
+randominitialpoint
+
+#Se define la primera estructura en una caja con dimensiones 60x60x60
+structure rod_ok.pdb
+  number 10
+  inside sphere 0. 0. 0. 16.
+end structure
+
+structure PLGA_compact.pdb
+  number 100
+  outside sphere 0. 0. 0. 17.
+  inside sphere 0. 0. 0. 50.
+end structure
+
+structure PEG2000_compact.pdb
+  number 200
+  inside sphere 0. 0. 0. 80.
+  outside sphere 0. 0. 0. 52.
+end structure
+
+#se define el output del sistema
+output 100plga_10rod_200peg2000_sphere.pdb
+
+
+
+

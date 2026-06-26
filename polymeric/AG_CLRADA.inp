@@ -1,0 +1,15 @@
+tolerance 3.0
+
+
+structure Ag_ok.pdb
+  number 1
+  fixed 0. 0. 0. 0. 0. 0.
+end structure
+
+structure CLKRADA1.pdb
+  number 55
+  outside sphere 0. 0. 0. 30.
+  inside sphere 0. 0. 0. 60.
+end structure
+
+output practico.pdb

@@ -1,0 +1,16 @@
+tolerance 2.0
+
+structure lipid.pdb
+ #se establecen el número de este tipo de moleculas
+  number 450
+ #es posible indicar el numero del atomo en especifico que se quiere dentro de la forma establecida 
+  atoms 88
+   inside sphere 0. 0. 0. 40. #esfera con centro 0,0,0 con radio de 29 A
+  end atoms
+  atoms 1
+   outside sphere 0. 0. 0. 55.
+  end atoms
+end structure
+
+
+output spherical_lipids.pdb
